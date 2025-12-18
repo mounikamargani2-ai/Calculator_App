@@ -1,0 +1,78 @@
+:root {
+    --bg: #f2f2f2;
+    --calc: #ffffff;
+    --btn: #e0e0e0;
+    --text: #000;
+    --accent: #ff9500;
+}
+
+.dark {
+    --bg: #121212;
+    --calc: #1e1e1e;
+    --btn: #333;
+    --text: #fff;
+}
+
+body {
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+.calculator {
+    background: var(--calc);
+    padding: 20px;
+    border-radius: 15px;
+    width: 340px;
+}
+
+.top {
+    display: flex;
+    gap: 5px;
+}
+
+#display {
+    flex: 1;
+    height: 55px;
+    font-size: 22px;
+    text-align: right;
+    padding-right: 10px;
+    border: none;
+    background: var(--btn);
+    color: var(--text);
+}
+
+.theme {
+    width: 45px;
+    border: none;
+    cursor: pointer;
+}
+
+.buttons {
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    height: 50px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: var(--btn);
+    color: var(--text);
+    cursor: pointer;
+}
+
+.equal {
+    background: #34c759;
+    color: white;
+}
+
+.zero {
+    grid-column: span 2;
+}

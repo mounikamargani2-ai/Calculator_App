@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <div class="top">
+        <input type="text" id="display" disabled>
+        <button class="theme" onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <div class="buttons">
+        <button onclick="memoryClear()">MC</button>
+        <button onclick="memoryRecall()">MR</button>
+        <button onclick="memoryAdd()">M+</button>
+        <button onclick="memorySub()">M-</button>
+
+        <button onclick="appendValue('(')">(</button>
+        <button onclick="appendValue(')')">)</button>
+        <button onclick="clearDisplay()">AC</button>
+        <button onclick="deleteLast()">⌫</button>
+
+        <button onclick="appendFunc('Math.sin(')">sin</button>
+        <button onclick="appendFunc('Math.cos(')">cos</button>
+        <button onclick="appendFunc('Math.tan(')">tan</button>
+        <button onclick="appendValue('/')">÷</button>
+
+        <button onclick="appendFunc('Math.log10(')">log</button>
+        <button onclick="appendFunc('Math.log(')">ln</button>
+        <button onclick="appendFunc('Math.sqrt(')">√</button>
+        <button onclick="appendValue('*')">×</button>
+
+        <button onclick="appendValue('7')">7</button>
+        <button onclick="appendValue('8')">8</button>
+        <button onclick="appendValue('9')">9</button>
+        <button onclick="appendValue('-')">−</button>
+
+        <button onclick="appendValue('4')">4</button>
+        <button onclick="appendValue('5')">5</button>
+        <button onclick="appendValue('6')">6</button>
+        <button onclick="appendValue('+')">+</button>
+
+        <button onclick="appendValue('1')">1</button>
+        <button onclick="appendValue('2')">2</button>
+        <button onclick="appendValue('3')">3</button>
+        <button onclick="appendPower()">xʸ</button>
+
+        <button class="zero" onclick="appendValue('0')">0</button>
+        <button onclick="appendValue('.')">.</button>
+        <button class="equal" onclick="calculate()">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
